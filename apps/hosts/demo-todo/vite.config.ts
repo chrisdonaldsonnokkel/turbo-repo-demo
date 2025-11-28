@@ -6,6 +6,9 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 3000,
-    host: true, // Listen on all addresses including localhost
+    host: "127.0.0.1", // Listen on localhost only (no macOS permission needed)
+  },
+  optimizeDeps: {
+    include: ["@nokkel/todo-domain"],
   },
 });

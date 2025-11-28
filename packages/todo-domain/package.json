@@ -5,6 +5,7 @@
   "types": "dist/index.d.ts",
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch",
     "test": "echo \"(todo-domain tests)\"",
     "lint": "echo \"(todo-domain lint)\""
   }
